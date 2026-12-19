@@ -66,7 +66,7 @@ class SarvagyaBirla:
         self.goal = "Build intelligent software that solves real-world problems"
 ```
 
-I'm a **B.Tech Computer Science Engineering student specializing in Artificial Intelligence & Machine Learning** at **IPS Academy Institute of Engineering & Science, Indore**.
+I'm a **B.Tech Computer Science Engineering student specializing in Artificial Intelligence & Machine Learning** at **IPS Academy Institute of Engineering & Science, Indore**
 
 I enjoy building systems where **AI meets real software engineering**.
 
